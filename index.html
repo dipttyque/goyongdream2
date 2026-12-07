@@ -3,730 +3,344 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="고용드림 고용지원금 정보센터. 청년일자리도약장려금·두루누리·통합고용세액공제·경정청구 등 사장님이 놓치기 쉬운 정부 고용지원금을 쉽게 정리해드립니다. 1분 무료 진단 신청하세요.">
 <meta name="format-detection" content="telephone=no">
-<meta name="description" content="개인사업자 사장님, 직원을 채용했다면 받을 수 있는 고용지원금이 있습니다. 30초 간편인증으로 우리 가게가 받을 수 있는 지원금을 무료로 확인하세요.">
-<title>고용드림 | 개인사업자 고용지원금 30초 무료 진단</title>
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="고용드림">
-<meta property="og:title" content="개인사업자 사장님, 놓치고 있는 고용지원금이 있습니다">
-<meta property="og:description" content="직원 1명만 있어도 받을 수 있는 정부 고용지원금. 30초 간편인증으로 우리 가게가 받을 수 있는 지원금을 바로 확인하세요.">
-<meta property="og:url" content="https://dipttyque.github.io/goyongdream2/">
-<meta property="og:image" content="https://dipttyque.github.io/goyongdream2/og-dream.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="개인사업자 사장님, 놓치고 있는 고용지원금이 있습니다">
-<meta name="twitter:description" content="30초 간편인증으로 우리 가게가 받을 수 있는 고용지원금을 무료로 확인하세요.">
-<meta name="twitter:image" content="https://dipttyque.github.io/goyongdream2/og-dream.png">
-<meta name="theme-color" content="#0077BE">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="고용드림 | 고용지원금 정보센터">
+<meta property="og:description" content="직원을 채용했다면 돌려받을 수 있는 고용지원금이 있습니다. 1분이면 우리 회사 지원 가능 여부를 확인하세요.">
+<title>고용드림 | 고용지원금 정보센터</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<style>
-/* ===== Reset ===== */
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-size:16px}
-body{
-  font-family:'Pretendard Variable','Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',-apple-system,sans-serif;
-  color:#0F172A;background:#EEF2F7;
-  line-height:1.72;word-break:keep-all;font-weight:450;
-  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
-  text-rendering:optimizeLegibility;font-feature-settings:"ss08","ss19";
-}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
-ul,ol{list-style:none}
-
-/* ===== Design Tokens ===== */
-:root{
-  --brand-blue:#0077BE;
-  --brand-blue-dark:#005F96;
-  --brand-navy:#0B2A47;
-  --brand-green:#3FA030;
-  --brand-green-light:#7ABD34;
-  --text:#0F172A;
-  --text-sub:#475569;
-  --text-mute:#6B7A8D;
-  --bg:#FFFFFF;
-  --bg-soft:#F5F8FC;
-  --bg-tint:#EAF3FB;
-  --line:#E4EAF1;
-  --line-soft:#EEF2F7;
-  --gold:#F2B705;
-  --shell:480px;
-  --cta-h:82px;
-}
-
-/* ===== Mobile shell ===== */
-.shell{
-  max-width:var(--shell);
-  margin:0 auto;
-  background:var(--bg);
-  min-height:100vh;
-  box-shadow:0 0 60px rgba(15,23,42,.09);
-  overflow:hidden;
-  padding-bottom:calc(var(--cta-h) + env(safe-area-inset-bottom));
-}
-.wrap{padding-left:22px;padding-right:22px}
-.section{padding:56px 0}
-.section-head{text-align:center;margin-bottom:38px}
-.eyebrow{
-  display:inline-block;font-size:12.5px;font-weight:800;
-  color:var(--brand-blue);letter-spacing:1.4px;margin-bottom:12px;
-}
-.section-title{
-  font-size:26px;font-weight:900;letter-spacing:-.8px;
-  line-height:1.35;color:var(--text);
-}
-.section-title .g{color:var(--brand-green)}
-.section-title .b{color:var(--brand-blue)}
-.section-sub{
-  margin-top:14px;font-size:15.5px;color:var(--text-sub);
-  line-height:1.72;font-weight:500;
-}
-
-/* ===== Header ===== */
-.header{
-  position:sticky;top:0;z-index:90;
-  background:rgba(255,255,255,.95);
-  backdrop-filter:saturate(180%) blur(12px);
-  -webkit-backdrop-filter:saturate(180%) blur(12px);
-  border-bottom:1px solid var(--line-soft);
-}
-.header-inner{
-  max-width:var(--shell);margin:0 auto;
-  display:flex;align-items:center;justify-content:space-between;
-  height:60px;padding:0 18px;
-}
-.logo-img{height:26px;width:auto}
-.header-cta{
-  display:inline-flex;align-items:center;gap:5px;
-  padding:9px 16px;background:var(--brand-blue);color:#fff;
-  border-radius:999px;font-size:13.5px;font-weight:800;
-  letter-spacing:-.2px;white-space:nowrap;
-  box-shadow:0 4px 12px rgba(0,119,190,.28);
-}
-
-/* ===== Hero ===== */
-.hero{
-  position:relative;overflow:hidden;
-  padding:44px 0 50px;
-  background:
-    radial-gradient(120% 80% at 85% -10%,rgba(0,119,190,.10) 0%,transparent 55%),
-    radial-gradient(120% 80% at 0% 110%,rgba(122,189,52,.12) 0%,transparent 55%),
-    linear-gradient(180deg,#F8FBFF 0%,#FFFFFF 100%);
-}
-.hero .wrap{position:relative;z-index:1;text-align:center}
-.hero-badge{
-  display:inline-flex;align-items:center;gap:7px;
-  padding:9px 16px;background:#fff;border:1.5px solid var(--line);
-  border-radius:999px;font-size:12.5px;font-weight:800;color:var(--text);
-  margin-bottom:20px;box-shadow:0 4px 12px rgba(15,23,42,.06);
-}
-.hero-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--brand-green);display:inline-block;box-shadow:0 0 0 3px rgba(63,160,48,.18)}
-.hero h1{
-  font-size:33px;font-weight:900;line-height:1.28;
-  letter-spacing:-1.2px;color:var(--text);margin-bottom:16px;
-}
-.hero h1 .hl{
-  background:linear-gradient(180deg,transparent 56%,rgba(122,189,52,.42) 56%);
-  padding:0 3px;
-}
-.hero h1 .blue{color:var(--brand-blue)}
-.hero-desc{
-  font-size:16px;color:var(--text-sub);line-height:1.72;
-  margin:0 auto 26px;font-weight:500;max-width:420px;
-}
-.hero-desc strong{color:var(--text);font-weight:800}
-.hero-cta{
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  width:100%;max-width:380px;padding:19px 28px;
-  background:var(--brand-blue);color:#fff;border-radius:16px;
-  font-size:18px;font-weight:800;letter-spacing:-.3px;
-  box-shadow:0 14px 30px rgba(0,119,190,.34);
-  transition:transform .2s,box-shadow .2s;
-}
-.hero-cta:active{transform:translateY(1px)}
-.hero-cta .arrow{transition:transform .25s}
-.hero-note{
-  margin-top:14px;font-size:13px;color:var(--text-mute);font-weight:600;
-  display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;
-}
-.hero-note b{color:var(--brand-blue);font-weight:800}
-.hero-trust{
-  display:grid;grid-template-columns:repeat(4,1fr);
-  gap:10px;margin:34px auto 0;padding-top:26px;
-  border-top:1px solid var(--line);max-width:420px;
-}
-.trust-item{text-align:center}
-.trust-num{display:block;font-size:19px;font-weight:900;color:var(--brand-blue);line-height:1.2;margin-bottom:4px;letter-spacing:-.4px}
-.trust-label{font-size:11.5px;color:var(--text-sub);font-weight:600;line-height:1.35}
-
-/* ===== Report mock ===== */
-.report{background:linear-gradient(180deg,#0B2A47 0%,#0E3560 100%);color:#fff}
-.report .section-head .eyebrow{color:#8FD0FF}
-.report .section-title{color:#fff}
-.report .section-sub{color:#B9CBE0}
-.report-mock{
-  margin-top:8px;background:#fff;color:var(--text);
-  border-radius:20px;padding:22px 20px 20px;
-  box-shadow:0 24px 50px rgba(4,20,40,.45);
-}
-.rm-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px dashed var(--line);margin-bottom:6px}
-.rm-title{font-size:15px;font-weight:900;letter-spacing:-.3px}
-.rm-title span{color:var(--brand-blue)}
-.rm-chip{font-size:11px;font-weight:800;color:var(--brand-green);background:#EAF7E7;padding:5px 10px;border-radius:999px}
-.rm-row{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line-soft)}
-.rm-row .l{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:700;color:var(--text)}
-.rm-check{width:19px;height:19px;border-radius:50%;background:var(--brand-green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;flex:0 0 auto}
-.rm-row .v{font-size:14.5px;font-weight:900;color:var(--brand-blue);letter-spacing:-.3px}
-.rm-total{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding:15px 16px;background:var(--bg-tint);border-radius:14px}
-.rm-total .l{font-size:14px;font-weight:800;color:var(--text)}
-.rm-total .v{font-size:22px;font-weight:900;color:var(--brand-blue);letter-spacing:-.6px}
-.rm-foot{margin-top:12px;font-size:11.5px;color:var(--text-mute);text-align:center}
-
-/* ===== Problem ===== */
-.problem{background:var(--bg-soft)}
-.problem-list{display:flex;flex-direction:column;gap:12px}
-.problem-card{
-  display:flex;gap:15px;align-items:flex-start;
-  background:#fff;padding:20px 18px;border-radius:16px;border:1px solid var(--line);
-}
-.problem-icon{
-  width:46px;height:46px;flex:0 0 auto;border-radius:13px;
-  background:var(--bg-tint);color:var(--brand-blue);
-  display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;
-}
-.problem-card h3{font-size:16.5px;font-weight:800;color:var(--text);margin-bottom:5px;line-height:1.4;letter-spacing:-.3px}
-.problem-card p{font-size:14px;color:var(--text-sub);line-height:1.66;font-weight:500}
-
-/* ===== Benefits ===== */
-.benefits{background:#fff}
-.benefit-list{display:flex;flex-direction:column;gap:14px}
-.benefit-card{
-  background:#fff;border:1px solid var(--line);border-radius:18px;
-  padding:22px 20px;position:relative;overflow:hidden;
-  box-shadow:0 6px 20px rgba(15,23,42,.04);
-}
-.benefit-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--brand-blue),var(--brand-green-light))}
-.benefit-tag{display:inline-block;padding:6px 13px;background:var(--bg-tint);color:var(--brand-blue);border-radius:999px;font-size:12px;font-weight:800;margin-bottom:12px;letter-spacing:.2px}
-.benefit-card h3{font-size:19px;font-weight:900;color:var(--text);line-height:1.34;margin-bottom:12px;letter-spacing:-.4px}
-.benefit-amount-label{display:block;font-size:12.5px;color:var(--text-mute);font-weight:700;margin-bottom:2px}
-.benefit-amount{font-size:26px;font-weight:900;color:var(--brand-blue);letter-spacing:-.8px;line-height:1.1}
-.benefit-amount .unit{font-size:15px;font-weight:800;margin-left:2px}
-.benefit-card p{margin-top:12px;font-size:13.5px;color:var(--text-sub);line-height:1.66;font-weight:500}
-
-/* ===== Cases ===== */
-.cases{background:var(--bg-soft)}
-.case-list{display:flex;flex-direction:column;gap:12px}
-.case-card{
-  background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px;
-  display:flex;align-items:center;justify-content:space-between;gap:14px;
-}
-.case-left{min-width:0}
-.case-badge{display:inline-block;font-size:11px;font-weight:800;color:var(--brand-green);background:#EAF7E7;padding:4px 10px;border-radius:999px;margin-bottom:9px}
-.case-desc{font-size:14px;font-weight:700;color:var(--text);line-height:1.45;letter-spacing:-.3px}
-.case-meta{margin-top:4px;font-size:12.5px;color:var(--text-mute);font-weight:600}
-.case-amount{flex:0 0 auto;text-align:right}
-.case-amount .num{font-size:20px;font-weight:900;color:var(--brand-blue);letter-spacing:-.5px;line-height:1.1}
-.case-amount .lbl{font-size:11px;color:var(--text-mute);font-weight:700;margin-top:2px}
-.case-foot{margin-top:14px;font-size:11.5px;color:var(--text-mute);text-align:center}
-
-/* ===== Steps ===== */
-.steps{background:var(--bg-soft)}
-.step-list{display:flex;flex-direction:column;gap:0;position:relative}
-.step-card{display:flex;gap:16px;align-items:flex-start;padding:16px 0;position:relative}
-.step-card:not(:last-child)::after{content:"";position:absolute;left:20px;top:52px;bottom:-4px;width:2px;background:linear-gradient(180deg,var(--brand-blue),rgba(0,119,190,.12))}
-.step-num{
-  width:41px;height:41px;flex:0 0 auto;border-radius:50%;
-  background:var(--brand-blue);color:#fff;font-size:16px;font-weight:900;
-  display:flex;align-items:center;justify-content:center;z-index:1;
-  box-shadow:0 6px 14px rgba(0,119,190,.3);
-}
-.step-body{padding-top:2px}
-.step-body h3{font-size:16.5px;font-weight:800;color:var(--text);margin-bottom:4px;letter-spacing:-.3px}
-.step-body p{font-size:13.5px;color:var(--text-sub);line-height:1.62;font-weight:500}
-.step-body .tag{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:800;color:var(--brand-green);background:#EAF7E7;padding:4px 10px;border-radius:999px}
-
-/* ===== Auth preview ===== */
-.authbox{background:linear-gradient(180deg,#F8FBFF,#EEF5FC);border:1px solid var(--line);border-radius:18px;padding:22px 20px;margin-top:6px}
-.authbox-lead{margin-top:0;margin-bottom:26px;background:linear-gradient(180deg,#FFFFFF,#EAF3FB);border:1.5px solid rgba(0,119,190,.32);box-shadow:0 12px 28px rgba(0,119,190,.14)}
-.authbox-lead h3{font-size:17px;color:var(--brand-blue-dark)}
-.authbox h3{font-size:16px;font-weight:900;color:var(--text);text-align:center;margin-bottom:6px;letter-spacing:-.3px}
-.authbox p{font-size:13px;color:var(--text-sub);text-align:center;line-height:1.6;margin-bottom:16px;font-weight:500}
-.auth-methods{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.auth-pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--text);background:#fff;border:1px solid var(--line);padding:9px 14px;border-radius:999px;box-shadow:0 3px 8px rgba(15,23,42,.05)}
-.auth-pill .k{width:15px;height:15px;border-radius:4px;background:#FAE100;display:inline-block}
-.auth-pill .n{width:15px;height:15px;border-radius:4px;background:#03C75A;display:inline-block}
-.auth-pill .t{width:15px;height:15px;border-radius:4px;background:var(--brand-blue);display:inline-block}
-
-/* ===== FAQ ===== */
-.faq{background:var(--bg-soft)}
-.faq-list{display:flex;flex-direction:column;gap:10px}
-.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 18px;font-size:15px;font-weight:700;color:var(--text);text-align:left;line-height:1.45;letter-spacing:-.3px}
-.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--bg-tint);color:var(--brand-blue);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:900;transition:transform .25s}
-.faq-item.active .faq-q .plus{transform:rotate(45deg);background:var(--brand-blue);color:#fff}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
-.faq-a-inner{padding:0 18px 18px;font-size:13.5px;color:var(--text-sub);line-height:1.72;font-weight:500}
-.faq-a-inner strong{color:var(--brand-blue);font-weight:800}
-.faq-item.active .faq-a{max-height:360px}
-
-/* ===== About ===== */
-.about{background:var(--brand-navy);color:#fff}
-.about .section-head{margin-bottom:26px}
-.about .eyebrow{color:#8FD0FF}
-.about .section-title{color:#fff}
-.about .section-sub{color:#B9CBE0}
-.about-text{font-size:14.5px;color:#CFDEEE;line-height:1.78;font-weight:500;margin-bottom:20px}
-.about-text strong{color:#fff;font-weight:800}
-.about-points{display:flex;flex-direction:column;gap:11px;margin-bottom:26px}
-.about-point{display:flex;align-items:center;gap:11px;font-size:14.5px;font-weight:700;color:#EAF2FB}
-.about-point .c{width:22px;height:22px;flex:0 0 auto;border-radius:50%;background:var(--brand-green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900}
-.about-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.about-stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:18px 14px;text-align:center}
-.about-stat .n{font-size:24px;font-weight:900;color:#fff;letter-spacing:-.6px;line-height:1.1}
-.about-stat .l{margin-top:5px;font-size:12.5px;color:#A9C0D8;font-weight:600}
-
-/* ===== Reviews ===== */
-.reviews{background:#fff}
-.review-list{display:flex;flex-direction:column;gap:12px}
-.review-card{background:var(--bg-soft);border:1px solid var(--line);border-radius:16px;padding:20px 18px}
-.review-stars{color:#F2B705;font-size:14px;letter-spacing:2px;margin-bottom:10px}
-.review-card p{font-size:14px;color:var(--text);line-height:1.7;font-weight:500;margin-bottom:14px}
-.review-who{display:flex;align-items:center;gap:11px}
-.review-avatar{width:38px;height:38px;border-radius:50%;background:var(--brand-blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex:0 0 auto}
-.review-name{font-size:13.5px;font-weight:800;color:var(--text)}
-.review-role{font-size:12px;color:var(--text-mute);font-weight:600}
-.review-foot{margin-top:14px;font-size:11.5px;color:var(--text-mute);text-align:center}
-
-/* ===== Final CTA ===== */
-.final{background:linear-gradient(160deg,#0077BE 0%,#005F96 100%);color:#fff;text-align:center}
-.final .badges{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.final .badges span{font-size:12px;font-weight:800;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);padding:7px 13px;border-radius:999px}
-.final h2{font-size:27px;font-weight:900;line-height:1.32;letter-spacing:-.8px;margin-bottom:12px}
-.final h2 .u{background:linear-gradient(180deg,transparent 56%,rgba(122,189,52,.55) 56%);padding:0 3px}
-.final p{font-size:15px;color:#DCEBF7;line-height:1.7;font-weight:500;margin:0 auto 26px;max-width:400px}
-.final-cta{
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  width:100%;max-width:400px;padding:20px 28px;
-  background:#fff;color:var(--brand-blue);border-radius:16px;
-  font-size:18px;font-weight:900;letter-spacing:-.3px;
-  box-shadow:0 16px 34px rgba(0,0,0,.24);transition:transform .2s;
-}
-.final-cta:active{transform:translateY(1px)}
-.final-cta .arrow{transition:transform .25s}
-.final-reassure{margin-top:16px;font-size:13px;color:#CFE4F5;font-weight:600;display:flex;flex-direction:column;gap:6px;align-items:center}
-.consent-note{max-width:410px;margin:18px auto 0;font-size:11.5px;line-height:1.6;font-weight:500}
-.final .consent-note{color:rgba(255,255,255,.68)}
-.hero-consent{max-width:400px;margin:12px auto 0;font-size:11px;line-height:1.55;color:var(--text-mute);font-weight:500}
-
-/* ===== Footer ===== */
-.footer{background:#08192B;color:#8FA6BE;padding:34px 0 30px;text-align:center}
-.footer-logo{font-size:16px;font-weight:900;color:#fff;letter-spacing:-.3px;margin-bottom:10px}
-.footer p{font-size:12.5px;line-height:1.7;margin-bottom:6px}
-.footer .tel{color:#fff;font-weight:800}
-.footer .disc{margin-top:14px;font-size:11px;color:#5C7590;line-height:1.65}
-.footer .copy{margin-top:14px;font-size:11px;color:#4C6280}
-
-/* ===== Sticky bottom CTA ===== */
-.sticky-cta{
-  position:fixed;left:0;right:0;bottom:0;z-index:100;
-  display:flex;justify-content:center;
-  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
-  background:linear-gradient(180deg,rgba(255,255,255,0),#fff 24%);
-  pointer-events:none;
-}
-.sticky-cta a{
-  pointer-events:auto;
-  display:flex;align-items:center;justify-content:center;gap:8px;
-  width:100%;max-width:calc(var(--shell) - 32px);
-  padding:17px 22px;background:var(--brand-blue);color:#fff;
-  border-radius:15px;font-size:17px;font-weight:900;letter-spacing:-.3px;
-  box-shadow:0 10px 28px rgba(0,119,190,.42);
-}
-.sticky-cta a .arrow{transition:transform .25s}
-.sticky-cta a:active{transform:translateY(1px)}
-
-/* ===== Reveal animation ===== */
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-
-@media (max-width:360px){
-  .hero h1{font-size:29px}
-  .section-title{font-size:23px}
-  .trust-num{font-size:17px}
-}
-</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="shell">
+<div class="wrap">
 
   <!-- Header -->
-  <header class="header">
-    <div class="header-inner">
-      <a class="logo-link" href="https://goyongdream.kr" aria-label="고용드림 홈페이지"><img class="logo-img" src="img/logo_full_dream.jpg" alt="고용드림"></a>
-      <a class="header-cta" data-cta href="#">1분 진단 <span aria-hidden="true">→</span></a>
+  <header class="hdr">
+    <div class="hdr-in">
+      <a href="https://goyongdream.kr/" class="brand">
+        <span class="mk">이음</span>
+        <span><span class="nm">고용<b>드림</b></span> <span class="sub">고용지원금 정보센터</span></span>
+      </a>
+      <a href="#apply" class="hdr-cta">무료 진단</a>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero" id="top">
-    <div class="wrap">
-      <span class="hero-badge"><span class="dot"></span> 개인사업자 전용 · 30초 간편인증</span>
-      <h1>개인사업자 사장님,<br>놓치고 있는<br><span class="hl"><span class="blue">고용지원금</span>이</span> 있습니다</h1>
-      <p class="hero-desc">직원 <strong>1명만 있어도</strong> 받을 수 있는 정부 고용지원금.<br>복잡한 서류 없이 <strong>30초 간편인증</strong>만 하면, 우리 가게가 받을 수 있는 지원금을 바로 확인해드립니다.</p>
-      <a class="hero-cta" data-cta href="#">내 지원금 30초 확인 <span class="arrow" aria-hidden="true">→</span></a>
-      <p class="hero-note"><b>로그인 없이</b> · <b>서류 없이</b> · <b>비용 없이</b></p>
-      <p class="hero-consent">※ 진단을 진행하시면 정확한 진단·업무대행을 위한 제휴 노무·세무법인의 개인정보 제공·이용에 동의한 것으로 간주됩니다.</p>
-
-      <div class="hero-trust">
-        <div class="trust-item"><span class="trust-num">수십 종</span><span class="trust-label">고용·정부지원금</span></div>
-        <div class="trust-item"><span class="trust-num">30초</span><span class="trust-label">간편인증 진단</span></div>
-        <div class="trust-item"><span class="trust-num">서류 0</span><span class="trust-label">진단 시 서류 없음</span></div>
-        <div class="trust-item"><span class="trust-num">비용 0</span><span class="trust-label">진단·상담 무료</span></div>
+  <!-- Hero + 번호 수집 폼 (2단) -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">고용드림 · 고용지원금 정보</span>
+        <h1>직원을 채용했다면,<br>받을 수 있는 <b>지원금</b>이 있어요</h1>
+        <p class="lead">수십 가지 고용지원금·세액공제, 복잡해서 놓치기 쉽죠.<br>고용드림이 쉽게 정리하고 1분 무료로 진단해드립니다.</p>
+        <div class="hero-badges">
+          <div class="b"><b>100%</b><span>진단·상담 무료</span></div>
+          <div class="b"><b>5년</b><span>최대 소급 환급</span></div>
+          <div class="b"><b>성공보수</b><span>받은 경우만</span></div>
+        </div>
       </div>
+      <form class="lead-form js-lead" id="apply" data-src="hero" novalidate>
+        <div class="lf-ttl">우리 회사 <b>지원 가능 여부</b> 1분 무료 확인</div>
+        <div class="lf-sub">연락처만 남기면 전문가가 직접 확인해 알려드려요</div>
+        <div class="lf-grid">
+          <div class="lf-field"><input type="text" name="name" placeholder="이름" autocomplete="name" required></div>
+          <div class="lf-field"><input type="tel" name="phone" class="js-phone" inputmode="numeric" placeholder="연락처 (010-0000-0000)" autocomplete="tel" required></div>
+        </div>
+        <label class="lf-agree"><input type="checkbox" name="agree" checked> <span>개인정보 수집·이용에 동의합니다 (무료 진단 안내 목적)</span></label>
+        <button type="submit" class="lf-submit">1분 무료 진단 신청하기</button>
+        <div class="lf-note">✓ 진단·상담 <b>100% 무료</b> · 받은 경우에만 수수료</div>
+      </form>
     </div>
   </section>
 
-  <!-- Steps / How it works -->
-  <section class="section steps">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">HOW IT WORKS</span>
-        <h2 class="section-title">복잡한 절차 없이,<br><span class="b">인증 한 번</span>이면 끝</h2>
-        <p class="section-sub">로그인도, 서류 제출도 없습니다.<br>카카오 등 <strong>간편인증 30초</strong>면 진단이 시작됩니다.</p>
-      </div>
+  <!-- 카테고리 -->
+  <nav class="cats" aria-label="카테고리">
+    <span class="cat-chip on">전체</span>
+    <span class="cat-chip">고용지원금</span>
+    <span class="cat-chip">세액공제·경정청구</span>
+    <span class="cat-chip">정책자금</span>
+    <span class="cat-chip">성공 사례</span>
+  </nav>
 
-      <div class="authbox authbox-lead">
-        <h3>사장님은 딱 이것만 하시면 됩니다</h3>
-        <p>대표자명·연락처 입력 후, 아래 간편인증 중<br>하나만 선택하면 <strong>30초면 끝</strong>납니다.</p>
-        <div class="auth-methods">
-          <span class="auth-pill"><span class="k"></span>카카오</span>
-          <span class="auth-pill"><span class="n"></span>네이버</span>
-          <span class="auth-pill"><span class="t"></span>통신사·PASS</span>
-        </div>
-      </div>
+  <!-- 글 목록 -->
+  <section class="sec" style="padding-top:22px">
+    <div class="sec-head"><h2>고용드림이 정리한 지원금 가이드</h2></div>
+    <div class="posts">
 
-      <div class="step-list">
-        <div class="step-card">
-          <div class="step-num">1</div>
-          <div class="step-body"><h3>30초 간편인증</h3><p>대표자 정보 입력 후 카카오·네이버 등 간편인증으로 본인확인만 하면 됩니다.</p><span class="tag">사장님이 하실 일은 여기까지</span></div>
+      <a class="post-card reveal" href="posts/goyong-2026-total.html">
+        <div class="pc-banner ph-total">
+          <span class="pc-tag">2026 총정리</span>
+          <span class="pc-bignum">고용지원금<br>한눈에 정리</span>
         </div>
-        <div class="step-card">
-          <div class="step-num">2</div>
-          <div class="step-body"><h3>지원금 자동 진단</h3><p>사업장 상황에 맞는 지원금과 예상 수령액을 자동으로 분석해 안내합니다.</p></div>
+        <div class="pc-body">
+          <div class="pc-cat">고용지원금</div>
+          <div class="pc-title">고용만 해도 받는 2026년 고용지원금 총정리</div>
+          <p class="pc-excerpt">청년 채용부터 고령자 재고용, 두루누리까지 — 2026년 달라진 고용지원금을 유형별로 한눈에 정리했습니다.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>필수 정보</span></div>
         </div>
-        <div class="step-card">
-          <div class="step-num">3</div>
-          <div class="step-body"><h3>서류 준비·신청 대행</h3><p>필요 서류는 고용드림이 직접 작성·제출까지 대행합니다.</p></div>
+      </a>
+
+      <a class="post-card reveal" href="posts/cheongnyeon-doyak.html">
+        <div class="pc-banner ph-young">
+          <span class="pc-tag">최대 1,200만원</span>
+          <span class="pc-bignum">청년 채용하면<br>최대 1,200만원</span>
         </div>
-        <div class="step-card">
-          <div class="step-num">4</div>
-          <div class="step-body"><h3>지원금 수령</h3><p>승인 완료 후 지원금이 입금됩니다. 성공 시에만 수수료가 발생합니다.</p></div>
+        <div class="pc-body">
+          <div class="pc-cat">고용지원금</div>
+          <div class="pc-title">채용만 해도 최대 1,200만원, 청년일자리도약장려금 총정리</div>
+          <p class="pc-excerpt">청년을 정규직으로 채용하면 기업에 최대 1,200만원. 2026년 조건과 신청 방법을 쉽게 정리했습니다.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>신청 가이드</span></div>
         </div>
-      </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/gyeongjeong-what.html">
+        <div class="pc-banner ph-refund">
+          <span class="pc-tag">5년 소급</span>
+          <span class="pc-bignum">이미 낸 세금<br>돌려받기</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">세액공제·경정청구</div>
+          <div class="pc-title">경정청구란? 이미 낸 세금, 5년 안에 돌려받을 수 있어요</div>
+          <p class="pc-excerpt">세무사에게 맡겼어도 고용·투자 세액공제가 누락됐을 수 있습니다. 경정청구 개념부터 절차까지 정리했어요.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>환급 가이드</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/integrated-tax-credit.html">
+        <div class="pc-banner ph-chart">
+          <span class="pc-tag">최대 1,550만원</span>
+          <span class="pc-bignum">통합고용<br>세액공제</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">세액공제·경정청구</div>
+          <div class="pc-title">직원 늘었다면 1인당 최대 1,550만원, 통합고용세액공제</div>
+          <p class="pc-excerpt">상시근로자가 증가한 기업에 3년간 세액공제. 과거 누락분은 경정청구로 소급 환급까지 가능합니다.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>환급 가이드</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/durunuri.html">
+        <div class="pc-banner ph-smallbiz">
+          <span class="pc-tag">보험료 80%</span>
+          <span class="pc-bignum">4대보험료<br>80% 지원</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">고용지원금</div>
+          <div class="pc-title">매달 나가는 4대보험료 80% 지원, 두루누리 총정리</div>
+          <p class="pc-excerpt">근로자 10명 미만 사업장이라면 국민연금·고용보험료의 최대 80%를 매월 지원받을 수 있어요.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>신청 가이드</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/continued-employment.html">
+        <div class="pc-banner ph-senior">
+          <span class="pc-tag">최대 1,080만원</span>
+          <span class="pc-bignum">정년 직원<br>계속고용</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">고용지원금</div>
+          <div class="pc-title">정년 맞은 직원 계속 고용하면 최대 1,080만원</div>
+          <p class="pc-excerpt">정년에 도달한 근로자를 계속 고용하면 1인당 월 30만원, 최대 3년간 1,080만원을 지원받습니다.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>신청 가이드</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/workers-count-error.html">
+        <div class="pc-banner ph-docs">
+          <span class="pc-tag">계산 주의</span>
+          <span class="pc-bignum">상시근로자 수<br>계산 오류</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">세액공제·경정청구</div>
+          <div class="pc-title">계산 하나 틀려서 세액공제를 통째로 놓치는 이유</div>
+          <p class="pc-excerpt">아르바이트·중도 입퇴사자·단시간 근로자 처리에서 자주 생기는 4가지 오류와 환급 가능성을 정리했어요.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>환급 가이드</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/labor-cost-3.html">
+        <div class="pc-banner ph-payroll">
+          <span class="pc-tag">인건비 절감</span>
+          <span class="pc-bignum">꼭 챙길<br>지원금 3가지</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">고용지원금</div>
+          <div class="pc-title">인건비 부담 줄여주는 고용지원금 3가지</div>
+          <p class="pc-excerpt">기업들이 가장 많이 받는 청년장려금·두루누리·통합고용세액공제를 한 번에 정리했습니다.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>핵심 요약</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/childcare-replacement.html">
+        <div class="pc-banner ph-parent">
+          <span class="pc-tag">월 최대 140만원</span>
+          <span class="pc-bignum">육아휴직<br>대체인력</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">고용지원금</div>
+          <div class="pc-title">육아휴직 인력 공백, 월 최대 140만원 지원받는 법</div>
+          <p class="pc-excerpt">육아휴직자의 빈자리를 대체인력으로 채운 기업에 월 최대 140만원을 지원합니다.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>신청 가이드</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/gijang-vs-gyeongjeong.html">
+        <div class="pc-banner ph-accounting">
+          <span class="pc-tag">꼭 알아야 할 것</span>
+          <span class="pc-bignum">기장 ≠<br>경정청구</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">세액공제·경정청구</div>
+          <div class="pc-title">기장 세무사가 있어도 경정청구는 따로 해야 하는 이유</div>
+          <p class="pc-excerpt">기장을 맡겨도 환급 항목은 자동으로 챙겨지지 않습니다. 왜 그런지 정리했어요.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>환급 가이드</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/policy-fund.html">
+        <div class="pc-banner ph-bank">
+          <span class="pc-tag">저금리 자금</span>
+          <span class="pc-bignum">정책자금<br>이란?</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">정책자금</div>
+          <div class="pc-title">은행 대출이 부담이라면, 꼭 알아야 할 정책자금 총정리</div>
+          <p class="pc-excerpt">낮은 금리·긴 상환 기간의 기업 전용 자금. 운전·시설자금 차이부터 신청 절차까지 정리했어요.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>자금 가이드</span></div>
+        </div>
+      </a>
+
+      <a class="post-card reveal" href="posts/policy-vs-loan.html">
+        <div class="pc-banner ph-finance">
+          <span class="pc-tag">비교 가이드</span>
+          <span class="pc-bignum">은행대출 vs<br>정책자금</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">정책자금</div>
+          <div class="pc-title">은행 대출보다 정책자금이 유리한 3가지 이유</div>
+          <p class="pc-excerpt">금리·한도·상환·평가 방식의 차이로 보는, 정책자금이 더 유리한 이유를 정리했습니다.</p>
+          <div class="pc-meta"><span>고용드림</span><span class="dot"></span><span>자금 가이드</span></div>
+        </div>
+      </a>
+
     </div>
   </section>
 
-  <!-- Report mock -->
-  <section class="section report">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">PREVIEW</span>
-        <h2 class="section-title">우리 가게<br>예상 진단 결과</h2>
-        <p class="section-sub">간편인증만 하면 이런 진단서를<br>바로 받아보실 수 있습니다.</p>
-      </div>
-      <div class="report-mock">
-        <div class="rm-head">
-          <div class="rm-title"><span>○○상회</span> 지원금 진단서</div>
-          <div class="rm-chip">무료 진단</div>
+  <!-- 성공 사례 -->
+  <section class="sec" style="background:var(--gray-2)">
+    <div class="sec-head"><h2>실제 환급·수령 사례</h2></div>
+    <div class="posts">
+      <a class="post-card reveal" href="posts/case-manufacturing.html">
+        <div class="pc-banner c-blue ph-factory">
+          <span class="pc-tag">고객 사례 · 제조업</span>
+          <span class="pc-bignum">4,200<span style="font-size:18px">만원</span></span>
         </div>
-        <div class="rm-row"><div class="l"><span class="rm-check">✓</span> 두루누리 사회보험</div><div class="v">월 최대 80%</div></div>
-        <div class="rm-row"><div class="l"><span class="rm-check">✓</span> 청년일자리도약장려금</div><div class="v">1,200만원</div></div>
-        <div class="rm-row"><div class="l"><span class="rm-check">✓</span> 고용촉진장려금</div><div class="v">1,440만원</div></div>
-        <div class="rm-row"><div class="l"><span class="rm-check">✓</span> 소상공인 정책자금</div><div class="v">한도 별도 산정</div></div>
-        <div class="rm-total"><div class="l">예상 지원 총액</div><div class="v">2,640만원+</div></div>
-        <p class="rm-foot">* 사업장 상황에 따라 달라지는 예시 화면입니다.</p>
-      </div>
+        <div class="pc-body">
+          <div class="pc-cat">성공 사례</div>
+          <div class="pc-title">제조업 18인, 통합고용세액공제 소급 환급기</div>
+          <p class="pc-excerpt">상시근로자 수 재계산으로 놓친 공제를 경정청구로 되찾은 과정을 소개합니다.</p>
+        </div>
+      </a>
+      <a class="post-card reveal" href="posts/case-service.html">
+        <div class="pc-banner ph-busyoffice">
+          <span class="pc-tag">고객 사례 · 서비스업</span>
+          <span class="pc-bignum">2,880<span style="font-size:18px">만원</span></span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">성공 사례</div>
+          <div class="pc-title">서비스업 9인, 청년장려금 받은 성공기</div>
+          <p class="pc-excerpt">청년 정규직 채용을 지원금으로 연결해 2,880만원을 받은 실제 사례입니다.</p>
+        </div>
+      </a>
+      <a class="post-card reveal" href="posts/case-retail.html">
+        <div class="pc-banner c-amber ph-warehouse">
+          <span class="pc-tag">고객 사례 · 도소매업</span>
+          <span class="pc-bignum">6,750<span style="font-size:18px">만원</span></span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">성공 사례</div>
+          <div class="pc-title">도소매 25인, 세액공제+두루누리 조합 확보기</div>
+          <p class="pc-excerpt">여러 제도를 한 번에 설계해 6,750만원을 확보한 유통회사 사례입니다.</p>
+        </div>
+      </a>
+      <a class="post-card reveal" href="posts/case-construction.html">
+        <div class="pc-banner ph-construction">
+          <span class="pc-tag">고객 사례 · 건설업</span>
+          <span class="pc-bignum">5,400<span style="font-size:18px">만원</span></span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">성공 사례</div>
+          <div class="pc-title">건설업 32인, 통합고용세액공제 소급 환급기</div>
+          <p class="pc-excerpt">일용직이 많아 뒤엉킨 상시근로자 수를 재계산해 놓친 공제를 되찾았습니다.</p>
+        </div>
+      </a>
+      <a class="post-card reveal" href="posts/case-logistics.html">
+        <div class="pc-banner ph-logistics">
+          <span class="pc-tag">고객 사례 · 운수·물류</span>
+          <span class="pc-bignum">4,800<span style="font-size:18px">만원</span></span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">성공 사례</div>
+          <div class="pc-title">물류 28인, 통합고용세액공제 확보기</div>
+          <p class="pc-excerpt">인력을 빠르게 늘린 만큼 쌓여 있던 세액공제를 소급까지 되찾았습니다.</p>
+        </div>
+      </a>
+      <a class="post-card reveal" href="posts/case-startup.html">
+        <div class="pc-banner ph-startup">
+          <span class="pc-tag">고객 사례 · IT 스타트업</span>
+          <span class="pc-bignum">3,600<span style="font-size:18px">만원</span></span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">성공 사례</div>
+          <div class="pc-title">IT 스타트업 15인, 청년장려금+세액공제 확보기</div>
+          <p class="pc-excerpt">청년 개발자 채용을 지원금·세액공제로 연결해 3,600만원을 확보했습니다.</p>
+        </div>
+      </a>
+      <a class="post-card reveal" href="posts/case-clinic.html">
+        <div class="pc-banner ph-clinic">
+          <span class="pc-tag">고객 사례 · 의원</span>
+          <span class="pc-bignum">2,100<span style="font-size:18px">만원</span></span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">성공 사례</div>
+          <div class="pc-title">의원 8인, 두루누리+세액공제 확보기</div>
+          <p class="pc-excerpt">"병원도 되나요?" 간호·행정 인력 채용을 지원금으로 연결한 사례입니다.</p>
+        </div>
+      </a>
+      <a class="post-card reveal" href="posts/case-restaurant.html">
+        <div class="pc-banner ph-restaurant">
+          <span class="pc-tag">고객 사례 · 음식점</span>
+          <span class="pc-bignum">1,900<span style="font-size:18px">만원</span></span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">성공 사례</div>
+          <div class="pc-title">음식점 12인, 청년장려금+두루누리 확보기</div>
+          <p class="pc-excerpt">알바 중심이라 포기했던 가게가 정규직 전환으로 지원금을 받았습니다.</p>
+        </div>
+      </a>
     </div>
-  </section>
-
-  <!-- Problem -->
-  <section class="section problem">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">WHY</span>
-        <h2 class="section-title">혹시 이런 생각,<br>하고 계신가요?</h2>
-        <p class="section-sub">많은 개인사업자 사장님이<br>받을 수 있는 지원금을 놓치고 있습니다.</p>
-      </div>
-      <div class="problem-list">
-        <div class="problem-card">
-          <div class="problem-icon">?</div>
-          <div><h3>"개인사업자는 해당 안 되겠지"</h3><p>법인만 받는다고 생각하기 쉽지만, 직원을 고용한 개인사업자도 받을 수 있는 지원금이 많습니다.</p></div>
-        </div>
-        <div class="problem-card">
-          <div class="problem-icon">!</div>
-          <div><h3>"신청 절차가 너무 복잡하다"</h3><p>요건 확인과 서류 준비가 까다로워 알아보다 포기한 경험, 사장님도 있으실 겁니다.</p></div>
-        </div>
-        <div class="problem-card">
-          <div class="problem-icon">₩</div>
-          <div><h3>"이미 받을 수 있던 걸 놓쳤다"</h3><p>직원을 채용하고도 전문가 없이는 무엇을 놓쳤는지 확인하기 어렵습니다.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Benefits -->
-  <section class="section benefits">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">정부지원사업</span>
-        <h2 class="section-title">개인사업자가<br>받을 수 있는 <span class="b">대표 지원금</span></h2>
-        <p class="section-sub">직원을 고용한 개인사업자라면<br>지금 해당 여부를 확인해보세요.</p>
-      </div>
-      <div class="benefit-list">
-        <div class="benefit-card">
-          <span class="benefit-tag">10인 미만 사업장</span>
-          <h3>두루누리 사회보험 지원</h3>
-          <span class="benefit-amount-label">보험료 최대</span>
-          <div class="benefit-amount"><span class="cu">80</span><span class="unit">%</span></div>
-          <p>10인 미만 사업장의 저임금 근로자 국민연금·고용보험료를 지원. 개인사업자 사장님이 가장 먼저 챙겨야 할 대표 혜택입니다.</p>
-        </div>
-        <div class="benefit-card">
-          <span class="benefit-tag">청년 고용</span>
-          <h3>청년일자리 도약장려금</h3>
-          <span class="benefit-amount-label">청년 1인당 최대</span>
-          <div class="benefit-amount"><span class="cu">1,200</span><span class="unit">만원</span></div>
-          <p>만 15~34세 청년을 정규직으로 채용한 사업장에 지원. 개인사업자도 요건을 갖추면 대상이 됩니다.</p>
-        </div>
-        <div class="benefit-card">
-          <span class="benefit-tag">취약계층 고용</span>
-          <h3>고용촉진 장려금</h3>
-          <span class="benefit-amount-label">1인당 2년 최대</span>
-          <div class="benefit-amount"><span class="cu">1,440</span><span class="unit">만원</span></div>
-          <p>취업취약계층을 정규직으로 채용한 사업장에 최대 2년간 지원하는 고용 장려 혜택입니다.</p>
-        </div>
-        <div class="benefit-card">
-          <span class="benefit-tag">고령·경력단절</span>
-          <h3>고령자·경력단절 고용지원금</h3>
-          <span class="benefit-amount-label">연 최대</span>
-          <div class="benefit-amount"><span class="cu">720</span><span class="unit">만원</span></div>
-          <p>60세 이상 고령자나 경력단절여성을 고용한 사업장에 주어지는 고용 장려 혜택입니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Cases -->
-  <section class="section cases">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">CASE</span>
-        <h2 class="section-title">개인사업자 <span class="g">실제 사례</span></h2>
-        <p class="section-sub">고용드림을 통해 실제로 지원금을 받은<br>개인사업자 사장님들의 사례입니다.</p>
-      </div>
-      <div class="case-list">
-        <div class="case-card">
-          <div class="case-left">
-            <span class="case-badge">음식점</span>
-            <div class="case-desc">두루누리 + 청년일자리도약</div>
-            <div class="case-meta">개인사업자 · 직원 4명</div>
-          </div>
-          <div class="case-amount"><div class="num"><span class="cu">1,860</span>만원</div><div class="lbl">누적 수령</div></div>
-        </div>
-        <div class="case-card">
-          <div class="case-left">
-            <span class="case-badge">미용실</span>
-            <div class="case-desc">고용촉진장려금 수령</div>
-            <div class="case-meta">개인사업자 · 직원 3명</div>
-          </div>
-          <div class="case-amount"><div class="num"><span class="cu">1,440</span>만원</div><div class="lbl">누적 수령</div></div>
-        </div>
-        <div class="case-card">
-          <div class="case-left">
-            <span class="case-badge">소매·유통</span>
-            <div class="case-desc">청년장려금 + 정책자금</div>
-            <div class="case-meta">개인사업자 · 직원 6명</div>
-          </div>
-          <div class="case-amount"><div class="num"><span class="cu">3,120</span>만원</div><div class="lbl">누적 수령</div></div>
-        </div>
-      </div>
-      <p class="case-foot">* 위 사례는 이해를 돕기 위한 예시이며, 실제 수령액은 사업장 상황에 따라 달라집니다.</p>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section faq">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">FAQ</span>
-        <h2 class="section-title">자주 묻는 질문</h2>
-        <p class="section-sub">개인사업자 사장님들이<br>가장 많이 물어보시는 질문입니다.</p>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q" type="button">개인사업자도 정말 받을 수 있나요? <span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner">네. 직원을 고용하고 <strong>4대보험에 가입</strong>한 개인사업자라면 받을 수 있는 지원금이 있습니다. 두루누리·청년일자리도약·고용촉진 등 개인사업자에게 해당하는 항목을 진단으로 확인해드립니다.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">간편인증은 안전한가요? <span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner">네. <strong>카카오·네이버·통신사(PASS)</strong> 등 공인된 간편인증만 사용하며, 본인확인 용도로만 쓰입니다. 아이디·비밀번호 로그인이나 복잡한 공동인증서 없이 30초면 완료됩니다.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">직원이 몇 명이어야 하나요? <span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner">직원 <strong>1명부터</strong> 해당하는 지원금이 있습니다. 오히려 10인 미만 소규모 사업장일수록 두루누리처럼 유리한 혜택이 많습니다.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">정말 무료인가요? <span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner">네, 진단과 상담은 <strong>전액 무료</strong>입니다. 실제 지원금이 성공적으로 수령된 경우에만 사전에 약정한 성공 수수료가 발생하며, 받지 못하면 수수료는 일체 없습니다.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">다른 세무사와 거래 중인데 괜찮나요? <span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner">가능합니다. 고용지원금 컨설팅만 <strong>별도로 진행</strong>할 수 있으며, 기존 세무 거래 관계에는 전혀 영향을 주지 않습니다.</div></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button">진단만 받고 진행 안 해도 되나요? <span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner">네, 부담 갖지 않으셔도 됩니다. 진단 결과를 확인한 뒤 직접 신청할지, 고용드림에 맡길지 <strong>사장님이 자유롭게 선택</strong>하시면 됩니다.</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="section about">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">ABOUT</span>
-        <h2 class="section-title">왜 고용드림인가요?</h2>
-        <p class="section-sub">정확한 근거에 의한 컨설팅,<br>그것이 고용드림의 원칙입니다.</p>
-      </div>
-      <p class="about-text">고용드림은 개인사업자 사장님이 놓치기 쉬운 <strong>고용지원금과 정부지원금·정책자금</strong>을 정확히 분석해, 받을 수 있는 모든 혜택을 안내하는 전문 서비스입니다. 단순 조회에 그치지 않고 <strong>서류 준비부터 실제 수령까지</strong> 전 과정을 책임지고 대행합니다.</p>
-      <div class="about-points">
-        <div class="about-point"><span class="c">✓</span> 개인사업자 맞춤 지원금 전문 분석</div>
-        <div class="about-point"><span class="c">✓</span> 전문 노무법인과 협업하는 정확한 진단</div>
-        <div class="about-point"><span class="c">✓</span> 서류 작성·제출까지 전 과정 대행</div>
-        <div class="about-point"><span class="c">✓</span> 성공 시에만 수수료가 발생하는 안심 구조</div>
-      </div>
-      <div class="about-stats">
-        <div class="about-stat"><div class="n">100%</div><div class="l">진단·상담 무료</div></div>
-        <div class="about-stat"><div class="n">수십 종</div><div class="l">고용·정부지원금</div></div>
-        <div class="about-stat"><div class="n">30초</div><div class="l">간편인증 진단</div></div>
-        <div class="about-stat"><div class="n">0원</div><div class="l">실패 시 수수료</div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Reviews -->
-  <section class="section reviews">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">REVIEW</span>
-        <h2 class="section-title">사장님들의<br>생생한 후기</h2>
-        <p class="section-sub">진단부터 수령까지,<br>고용드림과 함께한 이야기입니다.</p>
-      </div>
-      <div class="review-list">
-        <div class="review-card">
-          <div class="review-stars">★★★★★</div>
-          <p>"작은 식당이라 저는 해당 없는 줄 알았는데, 간편인증 한 번으로 두루누리랑 청년지원금까지 받을 수 있다고 해서 놀랐어요."</p>
-          <div class="review-who"><div class="review-avatar">김</div><div><div class="review-name">김○○ 사장님</div><div class="review-role">음식점 · 직원 4명</div></div></div>
-        </div>
-        <div class="review-card">
-          <div class="review-stars">★★★★★</div>
-          <p>"복잡한 서류를 알아서 챙겨주셔서 편했습니다. 무리한 약속 없이 받을 수 있는 것만 정확히 짚어줘서 믿음이 갔어요."</p>
-          <div class="review-who"><div class="review-avatar">이</div><div><div class="review-name">이○○ 사장님</div><div class="review-role">미용실 · 직원 3명</div></div></div>
-        </div>
-        <div class="review-card">
-          <div class="review-stars">★★★★★</div>
-          <p>"정책자금까지 함께 봐주셔서 매장 운영자금에 큰 도움이 됐습니다. 성공보수라 부담도 없었고요."</p>
-          <div class="review-who"><div class="review-avatar">박</div><div><div class="review-name">박○○ 사장님</div><div class="review-role">소매점 · 직원 6명</div></div></div>
-        </div>
-      </div>
-      <p class="review-foot">* 위 후기는 서비스 이해를 돕기 위한 예시이며, 실제 고객 후기로 교체해 사용하세요.</p>
-    </div>
-  </section>
-
-  <!-- Final CTA -->
-  <section class="section final">
-    <div class="wrap">
-      <div class="badges"><span>✓ 로그인 없이</span><span>✓ 서류 없이</span><span>✓ 비용 없이</span></div>
-      <h2>30초 <span class="u">간편인증</span>으로<br>지금 바로 확인하세요</h2>
-      <p>다음 화면에서 대표자명·연락처 입력 후 카카오 등 간편인증만 하면, 우리 가게가 받을 수 있는 지원금 진단 결과로 바로 연결됩니다.</p>
-      <a class="final-cta" data-cta href="#">내 지원금 30초 확인 <span class="arrow" aria-hidden="true">→</span></a>
-      <div class="final-reassure">
-        <span>✓ 인증 즉시 진단 결과 화면으로 연결됩니다</span>
-        <span>✓ 언제든지 부담 없이 그만두실 수 있습니다</span>
-      </div>
-      <p class="consent-note">‘내 지원금 확인’을 눌러 진단을 진행하시면, 정확한 지원금 진단과 신청 업무대행을 위해 입력하신 정보가 제휴 노무법인·세무법인에 제공되는 것에 동의하신 것으로 간주됩니다. 진단 결과 확인 후 진행 여부는 자유롭게 선택하실 수 있습니다.</p>
-    </div>
+    <p class="tiny" style="padding:0 20px">* 위 사례는 실제 상담 기반 예시이며, 금액은 회사 상황에 따라 달라집니다.</p>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="wrap">
-      <div class="footer-logo">고용드림</div>
-      <p>개인사업자 전문 · 노무법인과 협업하는 고용지원금 무료 진단 서비스</p>
-      <p class="tel">대표번호 070-4617-7477</p>
-      <p class="disc">본 서비스는 정확한 지원금 진단 및 신청 업무대행을 위하여 이용자가 입력한 개인정보를 제휴 노무법인·세무법인에 제공하며, 진단을 진행하는 경우 이에 동의한 것으로 봅니다. 본 페이지의 지원금 금액·요건은 정책 변동에 따라 달라질 수 있으며, 실제 적용 여부는 진단 상담 후 확정됩니다.</p>
-      <p class="copy">© 2026 고용드림. All rights reserved.</p>
+    <div class="fnm">고용<b>드림</b></div>
+    <div class="finfo">
+      고용지원금 무료 진단 서비스 · <a href="https://goyongdream.kr/" class="home" target="_blank" rel="noopener">고용드림 홈페이지 →</a><br>
+      본 페이지의 지원금 금액·요건은 정책 변동에 따라 달라질 수 있으며, 실제 적용 여부는 진단 상담 후 확정됩니다.
     </div>
+    <div class="fbot">© 2026 고용드림. All rights reserved.</div>
   </footer>
 
+  <!-- 하단 고정 CTA -->
+  <div class="sticky-cta">
+    <div class="sticky-in">
+      <div class="sticky-phone">📞 <b>1분 무료 진단</b>으로 우리 회사 지원 가능 여부를 확인하세요</div>
+      <a href="#apply" class="btn">무료 진단 신청하기 →</a>
+    </div>
+  </div>
+
 </div>
-
-<!-- Sticky bottom CTA -->
-<div class="sticky-cta">
-  <a data-cta href="#">내 지원금 30초 무료 확인 <span class="arrow" aria-hidden="true">→</span></a>
-</div>
-
-<script>
-/* ============================================================
-   🔧 설정: 진단 시작 페이지(개인사업자 간편인증 플로우)
-   - 모든 CTA 버튼이 이 주소로 이동합니다.
-   ============================================================ */
-var DIAGNOSIS_URL = 'https://taxpartner.kr/new/process1?corpType=priv&managerID=11233';
-
-/* 모든 CTA(data-cta)에 목적지 연결 */
-document.querySelectorAll('[data-cta]').forEach(function(a){
-  a.setAttribute('href', DIAGNOSIS_URL);
-});
-
-/* FAQ 아코디언 */
-document.querySelectorAll('.faq-q').forEach(function(btn){
-  btn.addEventListener('click',function(){
-    var item=btn.parentElement;
-    var open=item.classList.contains('active');
-    document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('active');});
-    if(!open)item.classList.add('active');
-  });
-});
-
-/* 스크롤 리빌 + 숫자 카운트업 */
-(function(){
-  var IO=window.IntersectionObserver;
-  function countUp(el){
-    var raw=el.textContent.replace(/,/g,'');
-    var m=raw.match(/\d+/); if(!m)return;
-    var target=parseInt(m[0],10); if(!target||target>1000000)return;
-    var dur=1100, st=null;
-    function step(ts){ if(!st)st=ts; var p=Math.min((ts-st)/dur,1);
-      var v=Math.floor(target*(1-Math.pow(1-p,3)));
-      el.textContent=v.toLocaleString('en-US');
-      if(p<1)requestAnimationFrame(step); else el.textContent=target.toLocaleString('en-US'); }
-    el.textContent='0'; requestAnimationFrame(step);
-  }
-  var rev=[].slice.call(document.querySelectorAll('.section-head,.problem-card,.benefit-card,.case-card,.step-card,.faq-item,.report-mock,.authbox,.about-text,.about-points,.about-stats,.review-card'));
-  var cnt=[].slice.call(document.querySelectorAll('.cu'));
-  if(!IO){ rev.forEach(function(e){e.classList.add('in');}); cnt.forEach(countUp); return; }
-  rev.forEach(function(e){ e.classList.add('reveal'); });
-  var ro=new IO(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}});},{threshold:.14,rootMargin:'0px 0px -6% 0px'});
-  rev.forEach(function(e){ro.observe(e);});
-  var co=new IO(function(es){es.forEach(function(e){if(e.isIntersecting){countUp(e.target);co.unobserve(e.target);}});},{threshold:.6});
-  cnt.forEach(function(e){co.observe(e);});
-})();
-</script>
+<script src="js/lead.js"></script>
 </body>
 </html>
